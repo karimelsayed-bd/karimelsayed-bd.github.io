@@ -4,16 +4,15 @@
 <meta name="description" content="Karim Elsayed, business development, Middle East and international markets. Based in Paris.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;1,300;1,400&family=Source+Sans+3:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css"></head><body id="top">
+<header id="header"><a class="logo" href="#top">Karim Elsayed</a><a class="menubtn" href="#menu" id="openmenu">Menu</a></header>
+<div id="menu" aria-hidden="true"><a class="close" href="#top" id="closemenu">Close</a><nav><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/karim-elsayed-4b0370201" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:karimmohamedmosbeh.elsayed@kedgebs.com">Email</a></nav></div>
 <section id="banner">
 <h1>Karim Elsayed Portfolio</h1>
-<p>Hello!</p>
-<p>I am a business development professional based in Paris. I have researched Middle East markets, worked with clients in the UK, Egypt and Saudi Arabia, and I speak Arabic natively.</p>
-<p>I am looking for a full-time role and I can start now.</p>
+<p>Hello! I work in business development and I live in Paris. I am looking for a full-time role.</p>
 <a class="btn" href="#projects">View my work</a>
 </section>
 <div id="page">
-<div id="bar"><div class="tab">Contact me</div><div class="ic"><a href="https://www.linkedin.com/in/karim-elsayed-4b0370201" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:karimmohamedmosbeh.elsayed@kedgebs.com">Email</a><a href="tel:+33774556433">Phone</a></div></div>
 <main id="projects">
 
 <section class="project">
@@ -51,7 +50,7 @@
 <ul><li>Finance &amp; Accounting Analyst at Thawabet (Feb 2024 to Feb 2025): I managed 200+ client accounts and cut reconciliation discrepancies by 15%.</li><li>Business &amp; Financial Operations Analyst at Ahmad Elamry (Feb 2025 to Aug 2025): I coordinated work across 10+ departments. Delivery times improved by 20% and productivity by 15%.</li></ul>
 </section>
 
-<section class="project">
+<section class="project" id="education">
 <h2>Education, Languages and Tools</h2>
 <div class="sub">Paris · Egypt</div>
 <div class="banner g5"><b>MSc KEDGE</b><span>International Business · Sales &amp; Negotiation</span></div>
@@ -68,4 +67,5 @@
 </main>
 </div>
 <footer>© 2026 Karim Elsayed</footer>
-</body></html>
+<script>var m=document.getElementById('menu');function o(e){e&&e.preventDefault();m.classList.add('on');m.setAttribute('aria-hidden','false')}function c(e){e&&e.preventDefault();m.classList.remove('on');m.setAttribute('aria-hidden','true')}
+document.getElementById('openmenu').onclick=o;document.getElementById('closemenu').onclick=c;m.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',c)});</script></body></html>
